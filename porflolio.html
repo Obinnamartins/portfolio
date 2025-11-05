@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="portfolio.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>Goldcode Portfolio</title>
+</head>
+<body>
+    <div class="container">
+        <header class="navbar">
+            <div class="logo">Gold<span>Code</span></div>
+              <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="nav-links">
+                <ul>
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#project">Project</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+        </header>
+        <section id="hero"  class="hero fade-in from-left">
+            <div class="hero-details">
+                <h3>Hi</h3>
+                <h2>I'm <span class="loader"></span> <br>A Full-Stack Web Developer</h2>
+                <p class="description">I'm passionate Full-Stack Developer who loves blending design and functionality 
+                        to build intuitive, modern web experiences. I enjoy transforming ideas into 
+                        clean, efficient, and scalable code.I specialize in building modern, responsive, and scalable web applications using
+                         HTML, CSS, JavaScript, React, Node.js, and MongoDB.</p>
+                        <a href="#projects" class="btn">View my work</a>
+
+                        <div class="social-links">
+                            <a href="https://github.com/Obinnamartins" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/obinna-martins-847457298" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href=" https://x.com/Nnam2051980Nnam?t=KDtlbCT_2iBrGg0cF8QiEg&s=08 " target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.facebook.com/martins.augustine.obinna" target="_blank"><i class="fab fa-facebook"></i></a>
+                            <a href="https://wa.me/2348139472943" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+            </div>
+            <div class="hero-image fade-in from-right">
+                <img src="./IMG_20220713_091850_630.jpg" alt="Image">
+            </div>
+        </section>
+
+        <section id="project" class="project fade-in from-bottom">
+            <h2>My Project </h2>
+            <hr class="title-line">
+                <div class="project-grid">
+                    <div class="project-card">
+                        <h3>Project One</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                            Dignissimos modi, debitis atque ut</p>
+                            <a href="https://github.com/Obinnamartins">View project </a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Project One</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                            Dignissimos modi, debitis atque ut</p>
+                            <a href="https://github.com/Obinnamartins">View project</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Project One</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                            Dignissimos modi, debitis atque ut</p>
+                            <a href="https://github.com/Obinnamartins">View project</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Project One</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                            Dignissimos modi, debitis atque ut</p>
+                            <a href="https://github.com/Obinnamartins">View project</a>
+                    </div>
+                </div>
+        </section>
+        <section id="contact" class="contact  fade-in from-right">
+            <h2>Contact Me</h2>
+            <hr class="title-line">
+            <p>Feel free to get in touch with me, i'm alway available to new  innovations,oppotunities and collaboration.</p>
+            <form>
+            <input type="text" class="name" placeholder="Your Name" required>
+             <textarea class="message" placeholder="Your Message" required></textarea>
+            <input type="email" class="email" placeholder="Your email" required>
+             <button class="submit">send Message</button>
+            </form>
+        </section>
+  <footer>
+    <p>© <span id="year"></span> Goldcode. All rights reserved.</p>
+  </footer>
+    </div>
+    <script src="portfolio.js"></script>
+</body>
+</html>
